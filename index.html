@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mi Portafolio</title>
+    <link rel="stylesheet" href="css/normalize.css">
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <header class="header">
+        <nav class="nav container">
+            <a href="index.html" class="nav__logo">Mi Portafolio</a>
+            <ul class="nav__links">
+                <li><a href="#inicio">Inicio</a></li>
+                <li><a href="#sobre-mi">Sobre Mí</a></li>
+                <li><a href="#proyectos">Proyectos</a></li>
+                <li><a href="#contacto">Contacto</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section id="inicio" class="hero">
+            <div class="hero__grid">
+                <div class="hero__quadrant" data-quadrant="1">
+                    <span class="quadrant__text quadrant__text--1">Inicio</span>
+                </div>
+                <div class="hero__quadrant" data-quadrant="2">
+                    <span class="quadrant__text quadrant__text--2">Sobre Mí</span>
+                </div>
+                <div class="hero__quadrant" data-quadrant="3">
+                    <span class="quadrant__text quadrant__text--3">Proyectos</span>
+                </div>
+                <div class="hero__quadrant" data-quadrant="4">
+                    <span class="quadrant__text quadrant__text--4">Contacto</span>
+                </div>
+            </div>
+        </section>
+
+        <section id="sobre-mi" class="about">
+            <div class="container">
+                <h2 class="section-title">Sobre Mí</h2>
+                <div class="about__content">
+                    <div class="about__text">
+                        <h3 class="about__subtitle">Desarrollador Full Stack & Diseñador UI/UX</h3>
+                        <p class="about__description">
+                            Con más de 5 años de experiencia creando experiencias digitales excepcionales. 
+                            Me especializo en el desarrollo web moderno y el diseño de interfaces intuitivas 
+                            que cautivan a los usuarios.
+                        </p>
+                        <div class="about__skills">
+                            <div class="skill">
+                                <span class="skill__name">Frontend</span>
+                                <div class="skill__bar"><div class="skill__progress" style="width: 95%"></div></div>
+                            </div>
+                            <div class="skill">
+                                <span class="skill__name">Backend</span>
+                                <div class="skill__bar"><div class="skill__progress" style="width: 85%"></div></div>
+                            </div>
+                            <div class="skill">
+                                <span class="skill__name">UI/UX</span>
+                                <div class="skill__bar"><div class="skill__progress" style="width: 90%"></div></div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="about__image">
+                        <img src="assets/img/background.jpg" alt="Foto de perfil">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="proyectos" class="projects">
+            <div class="container">
+                <h2 class="section-title">Mis Proyectos</h2>
+                <div class="projects__grid">
+                    <article class="project-card">
+                        <div class="project-card__image">
+                            <img src="assets/img/project1.jpg" alt="Proyecto 1">
+                        </div>
+                        <div class="project-card__content">
+                            <h3 class="project-card__title">E-commerce Platform</h3>
+                            <p class="project-card__description">
+                                Plataforma de comercio electrónico con sistema de pagos integrado y gestión de inventario.
+                            </p>
+                            <div class="project-card__tags">
+                                <span class="tag">React</span>
+                                <span class="tag">Node.js</span>
+                                <span class="tag">MongoDB</span>
+                            </div>
+                        </div>
+                    </article>
+                    <article class="project-card">
+                        <div class="project-card__image">
+                            <img src="assets/img/project2.jpg" alt="Proyecto 2">
+                        </div>
+                        <div class="project-card__content">
+                            <h3 class="project-card__title">Dashboard Analytics</h3>
+                            <p class="project-card__description">
+                                Sistema de análisis de datos en tiempo real con visualizaciones interactivas.
+                            </p>
+                            <div class="project-card__tags">
+                                <span class="tag">Vue.js</span>
+                                <span class="tag">D3.js</span>
+                                <span class="tag">Firebase</span>
+                            </div>
+                        </div>
+                    </article>
+                    <article class="project-card">
+                        <div class="project-card__image">
+                            <img src="assets/img/project3.jpg" alt="Proyecto 3">
+                        </div>
+                        <div class="project-card__content">
+                            <h3 class="project-card__title">Social Network App</h3>
+                            <p class="project-card__description">
+                                Red social con chat en tiempo real y compartición de contenido multimedia.
+                            </p>
+                            <div class="project-card__tags">
+                                <span class="tag">Angular</span>
+                                <span class="tag">Socket.io</span>
+                                <span class="tag">AWS</span>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section id="contacto" class="contact">
+            <div class="container">
+                <h2 class="section-title">Contacto</h2>
+                <div class="contact__content">
+                    <div class="contact__info">
+                        <h3 class="contact__subtitle">¡Hablemos!</h3>
+                        <p class="contact__description">
+                            Estoy disponible para proyectos freelance y oportunidades de trabajo full-time.
+                        </p>
+                        <div class="contact__details">
+                            <div class="contact__item">
+                                <i class="fas fa-envelope"></i>
+                                <span>denil.ramosr@gmail.com</span>
+                            </div>
+                            <div class="contact__item">
+                                <i class="fas fa-phone"></i>
+                                <span>+51 961 881 731</span>
+                            </div>
+                            <div class="contact__item">
+                                <i class="fas fa-map-marker-alt"></i>
+                                <span>Lima, Perú</span>
+                            </div>
+                        </div>
+                        <div class="contact__social">
+                            <a href="#" class="social-link"><i class="fab fa-github"></i></a>
+                            <a href="#" class="social-link"><i class="fab fa-linkedin"></i></a>
+                            <a href="#" class="social-link"><i class="fab fa-twitter"></i></a>
+                        </div>
+                    </div>
+                    <form class="contact__form">
+                        <div class="form-group">
+                            <input type="text" placeholder="Nombre" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" placeholder="Email" required>
+                        </div>
+                        <div class="form-group">
+                            <textarea placeholder="Mensaje" required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary">Enviar Mensaje</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2025 Mi Portafolio. Todos los derechos reservados.</p>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
